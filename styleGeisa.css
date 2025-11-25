@@ -1,0 +1,72 @@
+body {
+    color: white;
+    background: #0a0020; 
+    margin: 0px;
+    font-family: "Chakra Petch", sans-serif;
+    margin-bottom: 100px;
+}
+
+header {
+    border-bottom: solid 2px #2eeaff;
+    padding: 20px;
+    font-size: 32px;
+    color: #2eeaff;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.chamada {
+    background: linear-gradient(135deg, #6a00ff, #00eaff);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.chamada-texto {
+    margin-right: 5%;
+}
+
+h1 {
+    font-size: 40px;
+    color: #d9e7ff;
+}
+
+p {
+    font-size: 20px;
+    color: #bdeaff;
+}
+
+.categoria {
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 50px;
+}
+
+.categoria h2 {
+    color: #2eeaff;
+    margin-bottom: 15px;
+}
+
+.categoria-videos {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+}
+
+.categoria-videos img {
+    opacity: 0.6;
+    height: 200px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.categoria-videos img:hover {
+    opacity: 1.0;
+    border: 3px solid #2eeaff;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #2eeaff;
+}
